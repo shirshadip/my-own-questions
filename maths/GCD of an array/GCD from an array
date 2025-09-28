@@ -1,0 +1,4 @@
+you are given a array of integers n. You need to evaluate the greatest common divisors of the elements.
+
+Example: n=[6,8,12]
+output : 2
